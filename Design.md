@@ -1,12 +1,10 @@
 # Logos
----
 ### Regular
 ![Logo](http://api-lunacy.icons8.com/api/assets/7d921624-0002-480f-b82f-3c2d11de9aee/Bulb.png)
 ### Icon
 ![Small Icon](http://api-lunacy.icons8.com/api/assets/269bf12d-cdc2-475e-85d9-c84ce8859780/Group.png)
 
 # Colours
----
 ### Main Palette
 ![Colour Palette](http://api-lunacy.icons8.com/api/assets/bd6a3804-e8e8-42de-98e2-c30751645264/Colour-Palette.png)
 
@@ -15,7 +13,6 @@
 [MUN Brand Guide](https://www.mun.ca/marcomm/brand/standards/BrandStandards_August_2017_FA.pdf)
 
 # Typography
----
 ![Fonts Used](http://api-lunacy.icons8.com/api/assets/a490a4e0-e8bc-4e72-802b-f4f4b5c24834/Type.png)
 
 ## Inspiration
