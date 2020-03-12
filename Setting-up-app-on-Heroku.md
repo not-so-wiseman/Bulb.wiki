@@ -6,4 +6,4 @@
 2. Now you'll need yet another student account, go to [heroku]() to sign up for a student account on Heroku. Once your request is approved you'll receive an email with enough Heroku account credits for a year of Hobby Dyno (account level)
 
 ## Add Domain
-1. Under **Personal > _<app name>_ > Domains** click **Add Domain**. Your domain name must start with **www**. 
+1. Under **Personal > _< app name >_ > Domains** click **Add Domain**. Your domain name must start with **www**. 
