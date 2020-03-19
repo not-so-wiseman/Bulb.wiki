@@ -1,4 +1,4 @@
-# Setting up a Flask app on Heroku
+# Setting up a Flask app on Heroku (WIP)
 
 ## Sign up for Student accounts!
 1. Before you get started you'll need a Github student account, if haven't applied for one already follow this [link](https://education.github.com/discount_requests/new). The request can take up to 15 days to process.

@@ -1,2 +1,7 @@
-### Quick Links
-HTTP Routing Table
+### Quick Links :link:
+
+- [D2L HTTP Routing Table](https://docs.valence.desire2learn.com/http-routingtable.html)
+- [D2L Python SDK](https://docs.valence.desire2learn.com/clients/python/index.html)
+- [Bulb](https://www.blub.tech)
+- [Velocity UI kit](https://www.invisionapp.com/inside-design/design-resources/design-system-dashboard-ui-kit/)
+- [Bulb Brand Guide](./brandguide.pdf)
