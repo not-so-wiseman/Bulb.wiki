@@ -5,3 +5,4 @@
 - [Bulb](https://www.blub.tech)
 - [Velocity UI kit](https://www.invisionapp.com/inside-design/design-resources/design-system-dashboard-ui-kit/)
 - [Bulb Brand Guide](./brandguide.pdf)
+- [MaterialCalendarView](https://github.com/prolificinteractive/material-calendarview)
